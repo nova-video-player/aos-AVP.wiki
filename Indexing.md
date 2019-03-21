@@ -1,0 +1,1 @@
+For local storage in order to avoid some folder scanning since Nova relies on Android media library, it honors the use of .nomedia file. If such a file is present in a folder its content will not be indexed.
