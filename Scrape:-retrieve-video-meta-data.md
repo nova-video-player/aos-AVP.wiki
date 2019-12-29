@@ -20,4 +20,4 @@ List 3 is further processed by ordering the list with the first elements minimiz
 
 It helps a lot for shows like https://www.thetvdb.com/search?query=white%20collar
 
-Note that the Levenshtein distance might cause some problems when using non english search. For instance in french "White Collar" returns "FBI: Duo très spécial" which obviously has a large Levenshtein distance.
+Note that the Levenshtein distance might cause some problems when using non english search. For instance in French "White Collar" returns "FBI: Duo très spécial" which obviously has a large Levenshtein distance. A mitigation to this issue would be to force in settings search in English language.
