@@ -24,7 +24,7 @@ Note that deactivating passthrough does not force stereo downmix on recent Andro
 On a more technical side, current version of nova passthrough uses audiotrack and non passthrough uses opensles for most outputs cf. https://github.com/nova-video-player/aos-AVP/issues/196
 
 Some per device logic has been implemented to select audio output interface in [audio_interface.c](https://github.com/nova-video-player/aos-avos/blob/nova/Source/audio_interface.c) based on [device_config.c](https://github.com/nova-video-player/aos-avos/blob/nova/Source/device_config.c) hardware detection i.e.:
-- `audio_interface_impl_opensles`
+- `audio_interface_impl_opensles` 
 - `audio_interface_impl_audiotrack`
 - `audio_interface_impl_audiotrack_new`
 - `audio_interface_impl_audiotrack_java`
