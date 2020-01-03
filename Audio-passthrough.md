@@ -1,5 +1,5 @@
 Audio passthrough enables to transmit through HDMI interface compressed sound channels directly to your AV receiver that will perform the decoding and rendering. It is thus a feature targeted for Android TV or TV boxes.
-This feature is still experimental and can result in audio/video delay.
+This feature is still **experimental and can result in audio/video delay**.
 
 If you experience issues, disable audio passthrough: this will not prevent support for multi-channel decoding.
 
