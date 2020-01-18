@@ -21,6 +21,8 @@ Note that deactivating passthrough does not force stereo downmix on recent Andro
 
 **In short: on a stereo TV or not universal audio receiver, disable passthrough (you still get multichannel support).**
 
+**If you experience a systematic A/V delay, it can be compensated by adjusting while playing the video via the menu/tiles the delay value and keeping the setting global.**
+
 On a more technical side, current version of nova passthrough uses audiotrack and non passthrough uses opensles for most outputs cf. https://github.com/nova-video-player/aos-AVP/issues/196
 
 Some per device logic has been implemented to select audio output interface in [audio_interface.c](https://github.com/nova-video-player/aos-avos/blob/nova/Source/audio_interface.c) based on [device_config.c](https://github.com/nova-video-player/aos-avos/blob/nova/Source/device_config.c) hardware detection i.e.:
