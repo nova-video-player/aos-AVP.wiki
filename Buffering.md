@@ -6,10 +6,7 @@ Though there is a STREAM_DEFAULT_BUFFER_SIZE defined (LARGE version was for hard
 Instead in avos_mp_video.c, 24MB is hardcoded:
 ```
 stream_set_buffer_size(video->s, 24); // use less memory for NONLOCAL playback
-`stream_set_buffer_size(video->s, 24); // use less memory for S units
+stream_set_buffer_size(video->s, 24); // use less memory for S units
 ```
-In order to debug the smb to display
-Debug buffer starvation
-We are not using using no_sleep to buffer by block
-DBGH to see fill rate
-DBGS for streaming
+In order to debug `av.sh` script can be used and `av.sh smb` should display buffer used.
+Buffer starvation should be handled via `av.sh dgbh` to check fill rate.
