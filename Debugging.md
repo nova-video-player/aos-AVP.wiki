@@ -10,4 +10,9 @@
 # Multimedia debugging
 * multimedia native core can be debugged via options using CLI tool [av.sh](https://github.com/nova-video-player/aos-AVP/blob/nova/av.sh)
 * @av500 any inputs?
+* video av.sh dbgv 2
+* buffer size av.sh smb
+* stream av.sh dbgs 2
+* dbgcv dbgp dbgmng dbgsub dbgy dbgm dbgca 2
+* ./av.sh dbgca 2
 
