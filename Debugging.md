@@ -9,4 +9,5 @@
 * get nova specific logs via [logcat](https://developer.android.com/studio/command-line/logcat): `adb logcat --pid=$(adb shell pidof -s org.courville.nova) -v color`
 # Multimedia debugging
 * multimedia native core can be debugged via options using CLI tool [av.sh](https://github.com/nova-video-player/aos-AVP/blob/nova/av.sh)
+* @av500 any inputs?
 
