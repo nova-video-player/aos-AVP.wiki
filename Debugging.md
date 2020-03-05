@@ -5,14 +5,15 @@
 1. identify IP address in settings->network
 1. have Android device and debug host connected to same local network
 1. on host install Android SDK and debug tools
-1. on host launch adb connect <Android device IP address> or connect to device via USB
+1. on host launch adb connect <Android device IP address> or connect to device via USB (does not require any `adb connect` command)
+1. set the android serial so that no `-s` argument is required on adb: `export ANDROID_SERIAL="IDOFMYDEVICE"` where `IDOFMYDEVICE` is identified via `adb devices`
 * get nova specific logs via [logcat](https://developer.android.com/studio/command-line/logcat): `adb logcat --pid=$(adb shell pidof -s org.courville.nova) -v color`
 # Multimedia debugging
 * multimedia native core can be debugged via options using CLI tool [av.sh](https://github.com/nova-video-player/aos-AVP/blob/nova/av.sh)
-* @av500 any inputs?
-* video av.sh dbgv 2
-* buffer size av.sh smb
-* stream av.sh dbgs 2
-* dbgcv dbgp dbgmng dbgsub dbgy dbgm dbgca 2
-* ./av.sh dbgca 2
+* @vladoman any inputs?
+* video `av.sh dbgv 2`
+* buffer size `av.sh smb`
+* stream `av.sh dbgs 2`
+* others `dbgcv dbgp dbgmng dbgsub dbgy dbgm dbgca`
+* audio `av.sh dbgca 2`
 
