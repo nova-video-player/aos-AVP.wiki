@@ -1,5 +1,7 @@
 To scrape is the action of retrieving video meta data relying on two web services: thetvdb.com and tmdb.com.
 
+If you experience some issue with NOVA scraper, you can use the following simple test program https://github.com/nova-video-player/TestScraper to troubleshot what is going wrong and propose some enhancements.
+
 In the code [ShowScraper2.java](https://github.com/nova-video-player/aos-MediaLib/blob/v4/src/com/archos/mediascraper/xml/ShowScraper2.java) and [MovieScraper2.java](https://github.com/nova-video-player/aos-MediaLib/blob/v4/src/com/archos/mediascraper/xml/MovieScraper2.java) are performing this task based on the filename analysed after a pre-processing that performs a cleaning rejecting known bad text patterns.
 
 This cleaning process is performed here [MovieDefaultMatcher.java](https://github.com/nova-video-player/aos-MediaLib/blob/v4/src/com/archos/mediascraper/preprocess/MovieDefaultMatcher.java)
