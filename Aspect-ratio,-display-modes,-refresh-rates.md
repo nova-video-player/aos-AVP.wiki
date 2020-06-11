@@ -31,3 +31,11 @@ Note that surprisingly this is not possible on many Android TV TV sets like for 
 One can check the available refresh rates setting `DBG=true` in `Player.java` and looking at `D Player  : Display supported mode` logs when playing a video.
 
 And finally disable any motion interpolation setting on your TV as advised by the film industry cf. https://www.change.org/p/hdtv-manufacturers-please-stop-making-smooth-motion-the-default-setting-on-all-hdtvs
+
+# Minimizing judder adapting screen refresh rate to video framerate
+
+Nova minimizes the judder by adapting screen refresh rate to video framerate by minimizing the following metric:
+![ \text{argmax}_{r \in \text{available screen refresh rates}}\left\{ min\left\(r % \text{fps},\lvert r % \text{fps}-\text{fps}\rvert\right)/r \right\}](https://latex.codecogs.com/svg.latex?\text{argmax}_{r%20\in%20\text{available%20screen%20refresh%20rates}}\left\{%20min\left\(r%20%%20\text{fps},\lvert%20r%20%%20\text{fps}-\text{fps}\rvert\right)/r%20\right\})
+
+The following spreadsheet is available to play around with the resulting algorithm: https://docs.google.com/spreadsheets/d/126OQhsoCWJ6_c_eZd3KSqXVmAMxK3EusvdTvD1iyuoc/edit?usp=sharing
+
