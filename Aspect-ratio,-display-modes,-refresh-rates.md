@@ -39,3 +39,5 @@ min(refresh%fps,|refresh%fps-fps|)/refresh
 
 The following spreadsheet is available to play around with the resulting algorithm: https://docs.google.com/spreadsheets/d/126OQhsoCWJ6_c_eZd3KSqXVmAMxK3EusvdTvD1iyuoc/edit?usp=sharing
 
+This selection is performed in [Player.java](https://github.com/nova-video-player/aos-Video/blob/androidx/src/main/java/com/archos/mediacenter/video/player/Player.java)
+
