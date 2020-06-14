@@ -9,7 +9,7 @@ stream_set_buffer_size(video->s, 24); // use less memory for NONLOCAL playback
 stream_set_buffer_size(video->s, 24); // use less memory for S units
 ```
 In order to debug `av.sh` script can be used and `av.sh smb` should display buffer used.
-Buffer starvation should be handled via `av.sh dgbh` to check fill rate.
+Buffer starvation should be handled via `av.sh dbghd` to check fill rate.
 
 SMB buffer size is detailed in `Include/stream.h` with `STREAM_DEFAULT_BUFFER_SIZE`.
 There is also the `StreamOverHttp.java` `BUFFER_SIZE`.
