@@ -24,3 +24,11 @@ It helps a lot for shows like https://www.thetvdb.com/search?query=white%20colla
 
 Note that the Levenshtein distance might cause some problems when using multi-lingual search. For instance in French "White Collar" returns "FBI: Duo très spécial" which obviously has a large Levenshtein distance. This problem has been recently solved via computing both locale language and english Levenshtein metrics and selecting showID that has the minimum Levenshtein distance and rematching show title in local language.
 A preferable mitigation to this issue would be that thetvdb backend itself sorts the results by popularity. Such request has been made to thetvdb here https://gitlab.thetvdb.com/site/thetvdb_api/issues/75 and there https://forums.thetvdb.com/viewtopic.php?f=17&t=60976
+
+### TIP:
+
+For a rapid identification of recordings with external backends and without additional NFO files, you can just rename the files using this fast&ditry technique: If the original filename is `RECORDING_FILE_WHATEVER.TS`, then append at the beginning:
+* Movies:  `TITLE.hdtv.RECORDING_FILE_WHATEVER.TS`
+* TV-Shows: `TITLE_S00E00.hdtv.RECORDING_FILE_WHATEVER.TS`
+
+Then when re-scanning the directory the scrapping process will identify the content based on the TITLE.
