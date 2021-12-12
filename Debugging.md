@@ -11,6 +11,11 @@
 * get nova specific logs via [logcat](https://developer.android.com/studio/command-line/logcat) under linux: `adb logcat --pid=$(adb shell pidof -s org.courville.nova)`
 * get nova specific logs via [logcat](https://developer.android.com/studio/command-line/logcat) under windows skip the pid part (this will provide all the logs of the platform and not only nova): `adb logcat`
 # Multimedia debugging
+* provide supported codecs on your platform via the following commands or using an export of the output provided by this app on your device https://play.google.com/store/apps/details?id=com.parseus.codecinfo
+```
+adb shell cat /vendor/etc/media_codecs_*.xml
+adb shell dumpsys media.player
+```
 * multimedia native core can be debugged via options using CLI tool [av.sh](https://github.com/nova-video-player/aos-AVP/blob/nova/av.sh)
 * video `av.sh dbgv 2` (look at buffer fill [  0%])
 * buffer size `av.sh smb`
