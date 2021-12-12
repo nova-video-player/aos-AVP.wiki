@@ -16,6 +16,7 @@
 adb shell cat /vendor/etc/media_codecs_*.xml
 adb shell dumpsys media.player
 ```
+* relevant logs when playing the file on the device can be extracted using `adb logcat -v brief | grep -i -E "avos|mediacodec|omx|audio"`
 * multimedia native core can be debugged via options using CLI tool [av.sh](https://github.com/nova-video-player/aos-AVP/blob/nova/av.sh)
 * video `av.sh dbgv 2` (look at buffer fill [  0%])
 * buffer size `av.sh smb`
