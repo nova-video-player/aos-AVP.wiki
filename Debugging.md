@@ -113,3 +113,5 @@ Other options can be activated for instance:
   <!--logger name="com.archos.filecorelibrary.ftp" level="DEBUG"/-->
 ```
 To activate any of these options remove the starting `!--` and trailing `--`.
+## Get a dump of nova media database
+To dump nova mediaDb you can click 10 times on the nova settings->software decoding, it will enable more options, one of them at the end of the settings list being media database export. You will need to pull it from internal storage located in `/sdcard/org.courville.nova-media.db` on v5 but located in `/sdcard/Android/org.courville.nova/files/org.courville.nova-media.db` on v6.
