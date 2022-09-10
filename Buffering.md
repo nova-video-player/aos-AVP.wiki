@@ -15,7 +15,7 @@ In `stream.h` there is also `VIDEO_MINDATA_SIZE`, `STREAM_LARGE_BUFFER_SIZE`, `S
 
 # Usage
 
-* `avos_mp_video.c:avos_mp_video_open` `stream_set_buffer_size(video->s, 48)`
+* `avos_mp_video.c:avos_mp_video_open` `stream_set_buffer_size(video->s, 48)`: streaming buffer size to adjust with resolution, peak bitrate...
 * `stream.h` `VIDEO_MINDATA_SIZE`: to cope with video frames size (can be HUGE, needs to be increased with resolution increase)
  
 # History
