@@ -1,6 +1,6 @@
 * Principles:
   * Timestamps derivation are not changed by audio_speed
-  * audio_speed > 1 means that parsers are outputting audio/video quicker with smaller time units yielding higher timestamps
+  * when audio_speed > 1, parser is outputting audio/video quicker with smaller time units
   * this means realtime = stream->video_time * audio_speed to scale it back to real value, and conversely stream->video_time = real_time / audio_speed
 * Definitions:
   * rt := real video/audio time
@@ -18,7 +18,7 @@
 * From `stream`
 	* `stream_set_av_speed` is called for a change of as and sets AudioTrack audio speed via `audio_interface_change_audio_speed` and `stream_seek_time` to current stream rt i.e.  `stream_get_current_time` with `STREAM_SEEK_BACKWARD`
 * From `stream_video`
-  * `_output_frame_no_resize`: `s->video_time` and `s->sink_ref_time` are rt/as and increments are (msPerFrame / as)
+  * `_output_frame_no_resize`: `s->video_time` and `s->sink_ref_time` are rt/as and increments are (mspf / as)
   * `stream_get_time_default`: returns rt
   * **QUESTION** in `_real_time` there is `s->speed` concept that could be used instead with `mult` & `div`?
   * **QUESTION** `_put_frame_in_sink` calls `_real_time`, should it be updated to take as?
@@ -28,7 +28,7 @@
 * From `stream_subtitles`
 	* `_sub_decode` for internal subs operates on `cdata->time` thus requires `s->video_time` and not rt but external subs operate on rt and thus requires as * `s->video_time`
 * From `stream_sync`
-  * `_output_frame_no_resize` `s->sink_ref_time` increments/decrements are msPerFrame/as
+  * `_output_frame_no_resize` `s->sink_ref_time` increments/decrements are mspf/as
   * **TOCHECK** check `sink_ref_time` vs. `vid_ref_time`
 * From `stream_sink`
   * nothing is done there
