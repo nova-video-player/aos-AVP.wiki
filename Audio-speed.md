@@ -14,7 +14,7 @@
   * `_get_XXX_time`: time is rt
   * `GET_XXX_TS`: timestamps are rt
   * `_seek`: need to seek to `_get_XXX_time`/as i.e. rt/as
-  * `_calc_rate`: **TODO** why should it be changed??? called by `stream_video:_parser_thread` and used to modify `vtime_parsed/vcurrent_rate` and `atime_parsed/acurrent_rate` **TODO** what is their used
+  * `_calc_rate`: **TODO** why should it be changed??? called by `stream_video:_parser_thread` and used to modify `vtime_parsed/vcurrent_rate` and `atime_parsed/acurrent_rate` **TODO** where is it used and should it be scaled?
 * From `stream`
 	* `stream_set_av_speed` is called for a change of as and sets AudioTrack audio speed via `audio_interface_change_audio_speed` and `stream_seek_time` to current stream rt i.e.  `stream_get_current_time` with `STREAM_SEEK_BACKWARD`
 * From `stream_video`
