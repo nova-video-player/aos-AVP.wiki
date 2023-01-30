@@ -27,9 +27,9 @@
 * From `stream_audio`
   * **TOCHECK** no modification there
 * From `stream_subtitles`
-	* `_sub_decode` for internal subs operates on `cdata->time` thus requires `s->video_time` and not `rt` but external subs operate on `rt` and thus requires as * `s->video_time`
+	* `_sub_decode` for internal subs operates on `cdata->time` thus requires `s->video_time` and not `rt` but external subs operate on `rt` and thus requires `as*s->video_time`
 * From `stream_sync`
-  * `_output_frame_no_resize` `s->sink_ref_time` increments/decrements are mspf/as
+  * `_output_frame_no_resize` `s->sink_ref_time` increments/decrements are `mspf/as`
   * **TOCHECK** check `sink_ref_time` vs. `vid_ref_time`
 * From `stream_sink`
   * nothing is done there
