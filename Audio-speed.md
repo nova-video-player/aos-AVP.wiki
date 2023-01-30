@@ -1,10 +1,10 @@
 * Design:
   * timestamps derivation are not changed by audio_speed
-  * when `audio_speed > 1`, parser is outputting audio/video quicker with smaller time units
-  * this means `realtime = stream->video_time * audio_speed` to scale it back to real value, and conversely `stream->video_time = real_time / audio_speed`
+  * when `audio_speed>1`, parser is outputting audio/video quicker with smaller time units
+  * this means `realtime=stream->video_time*audio_speed` to scale it back to real value, and conversely `stream->video_time=real_time/audio_speed`
 * Notations:
   * `rt` := real video|audio time
-  * `as` := audio speed (2x -> 2.0f), 0.25<=as<=2.00 (`audio_interface_get_audio_speed()`)
+  * `as` := audio speed (2x -> 2.0f), `0.25<=as<=2.00` (`audio_interface_get_audio_speed()`)
   * `mspf` := milli seconds per frame (`s->video->msPerFrame`)
 * **QUESTIONS** 
   * should `video->bytesPerSec` be scaled too?
