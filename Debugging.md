@@ -24,9 +24,9 @@ adb shell dumpsys media.player
 * others `dbgcv dbgp dbgmng dbgsub dbgy dbgm dbgca`
 * audio `av.sh dbgca 2`
 # slf4j/logback debug infrastructure 
-Starting with v5.15.16 version, nova uses [slf4j](http://www.slf4j.org/) and [logback-android](https://github.com/tony19/logback-android) debug infrastructure allowing to activate logs on release app when needed through pushing the `logback.xml` specific configuration file in `/sdcard/Download/org.courville.nova/` via:
+Starting with v5.15.16 version, nova uses [slf4j](http://www.slf4j.org/) and [logback-android](https://github.com/tony19/logback-android) debug infrastructure allowing to activate logs on release app when needed through pushing the `logback.xml` specific configuration file in `/sdcard/Android/data/org.courville.nova/files/Android/data/org.courville.nova/files/logback/` via:
 ```
-adb push logback.xml /sdcard/Download/org.courville.nova/logback.xml
+adb push logback.xml /sdcard/Android/data/org.courville.nova/files/Android/data/org.courville.nova/files/logback/logback.xml
 ```
 After force stop nova and relaunch of nova, it should generates logs and you can pull them via:
 ```
