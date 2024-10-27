@@ -7,7 +7,7 @@
   * `as` := audio speed (2x -> 2.0f), `0.25<=as<=2.00` (`audio_interface_get_audio_speed()`)
   * `mspf` := milli seconds per frame (`s->video->msPerFrame`)
 * **QUESTIONS** 
-  * should `video->bytesPerSec` be scaled too?
+  * should `video->bytesPerSec` be scaled too? It should not because it represents real data rate.
 * From `audio_interface_audiotrack_java`
 	* sets the audio speed and configures `PlayParams` of `AudioTrack` to set/change output audio rate without pitch
 * From `stream_parser`:
