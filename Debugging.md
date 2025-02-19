@@ -30,7 +30,7 @@ Starting with v5.15.16 version, nova uses [slf4j](http://www.slf4j.org/) and [lo
 adb push logback.xml /sdcard/Android/data/org.courville.nova/files/logback/logback.xml
 ```
 An exemple of such a file can be found here: [`logback.xml`](https://raw.githubusercontent.com/nova-video-player/aos-AVP/refs/heads/nova/logback/logback.xml).
-In order to get logs you need to edit the `logback.xml` file and switch the debug verbosity from `INFO` to `DEBUG` or `TRACE` when appropriate. 
+In order to get logs you need to edit the `logback.xml` file and switch the debug verbosity from `INFO` to `DEBUG` or `TRACE` when appropriate. Logs will be shown to logcat appender and not saved in the `debug.log` file unless you add `LOG_FILE` appender to the class you want to debug.
 After force stop nova and relaunch of nova, it should generates logs and you can pull them via:
 ```
 adb pull /sdcard/Android/data/org.courville.nova/files/logback/debug.log
