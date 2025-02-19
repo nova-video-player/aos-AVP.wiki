@@ -39,6 +39,7 @@ To stop all logs to be generated you can:
 ```
 adb shell rm /sdcard/Android/data/org.courville.nova/files/logback/logback.xml
 ```
-When debugging SMB you can use this specific file: [`logback-smb.xml`](https://raw.githubusercontent.com/nova-video-player/aos-AVP/refs/heads/nova/logback/logback-smb.xml) (you will need to rename it to `logback.xml` before pushing it to the device via adb as explained above).
+## SMB jcifs-ng debugging
+When debugging SMB jcifs-ng you can use this specific file: [`logback-smb.xml`](https://raw.githubusercontent.com/nova-video-player/aos-AVP/refs/heads/nova/logback/logback-smb.xml) (you will need to rename it to `logback.xml` before pushing it to the device via adb as explained above).
 ## Get a dump of nova media database
 To dump nova mediaDb you can click 10 times on the nova settings->software decoding, it will enable more options, one of them at the end of the settings list being media database export. You will need to pull it from internal storage located in `/sdcard/org.courville.nova-media.db` on v5 but located in `/sdcard/Android/org.courville.nova/files/org.courville.nova-media.db` on v6.
